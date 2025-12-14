@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Text From Image Extractor · Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 20% 20%, rgba(26,115,232,0.12), transparent 38%), #0b1320;
+        color: #e8ecf5;
+      }
+      main {
+        background: rgba(13,18,33,0.92);
+        width: min(860px, 92vw);
+        padding: 32px 36px;
+        border-radius: 18px;
+        border: 1px solid rgba(255,255,255,0.08);
+        box-shadow: 0 28px 64px rgba(0, 0, 0, 0.48);
+        backdrop-filter: blur(14px);
+      }
+      h1, h2 {
+        color: #fff;
+        margin: 0 0 12px;
+      }
+      h1 {
+        font-size: 1.9rem;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin-top: 22px;
+      }
+      p {
+        margin: 8px 0 14px;
+        color: #d3d9e6;
+      }
+      ul {
+        padding-left: 20px;
+        margin: 6px 0 14px;
+      }
+      li { margin-bottom: 8px; }
+      .muted { color: #9fb1d3; font-size: 0.95rem; }
+      a { color: #7fb6ff; }
+      strong { color: #fff; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Text From Image Extractor – Privacy Policy</h1>
+      <p class="muted">Effective date: 2024-09-01</p>
+
+      <p>This policy explains how the Text From Image Extractor Chrome extension and its companion server handle data. By using the extension or associated website, you agree to this policy.</p>
+
+      <h2>Information we collect and why</h2>
+      <ul>
+        <li><strong>Selected page content and screenshots</strong> (extension): When you drag to capture a region, the extension reads visible text on the page locally and captures a cropped screenshot of that region. The cropped image is sent to our server and to OpenAI’s Vision API only to generate OCR text for you. We do not store these images or the extracted text after completing the request.</li>
+        <li><strong>Account data</strong> (server): If you create an account, we collect your email address, hashed password (Argon2id), or Google account ID/email when you sign in with Google. We generate session tokens stored in an HTTP-only cookie to keep you signed in.</li>
+        <li><strong>Subscription/billing data</strong> (server): If billing is enabled, payments are processed by Stripe. We receive your Stripe customer ID, subscription status, and trial dates. We do not receive or store full payment card numbers.</li>
+        <li><strong>Service metadata</strong>: Our server keeps minimal logs (timestamp, IP, user agent, error details) to operate the service securely and prevent abuse.</li>
+        <li><strong>Extension settings</strong>: The extension stores configuration (e.g., backend URL, auth settings) in `chrome.storage.sync` so it can reach your deployed server. No browsing history is collected.</li>
+      </ul>
+
+      <h2>How we use data</h2>
+      <ul>
+        <li>Provide the OCR and clipboard functionality you request.</li>
+        <li>Authenticate you, maintain sessions, and show your entitlement/subscription status.</li>
+        <li>Process payments and manage trials/subscriptions when billing is enabled.</li>
+        <li>Secure the service, prevent fraud/abuse, and debug reliability issues.</li>
+      </ul>
+
+      <h2>Sharing and disclosure</h2>
+      <ul>
+        <li><strong>OpenAI</strong> receives the cropped region image solely to return OCR text; inputs and outputs are not used to train OpenAI models.</li>
+        <li><strong>Stripe</strong> processes payments; card data never touches our servers.</li>
+        <li><strong>Google</strong> is used for OAuth if you choose Google sign-in.</li>
+        <li>We do not sell user data or use it for advertising. We disclose information only if required by law or to protect the service and users.</li>
+      </ul>
+
+      <h2>Data retention</h2>
+      <ul>
+        <li>Cropped images and OCR results are discarded after the response is returned.</li>
+        <li>Session cookies expire after roughly 30 days or when you sign out.</li>
+        <li>Account and subscription records are kept while your account is active; you can request deletion.</li>
+        <li>Server logs are retained for a limited period for security and troubleshooting.</li>
+      </ul>
+
+      <h2>Cookies and local storage</h2>
+      <ul>
+        <li>An HTTP-only session cookie (`rtc_session`) keeps you signed in.</li>
+        <li>A CSRF cookie (`rtc_csrf`) protects form submissions.</li>
+        <li>Extension settings are stored in `chrome.storage.sync` to remember your backend URL and auth config.</li>
+      </ul>
+
+      <h2>Your choices</h2>
+      <ul>
+        <li>Uninstall the extension to stop all data flow from the browser.</li>
+        <li>Sign out from the extension or revoke Google access in your Google account settings.</li>
+        <li>Contact us to delete your account and associated data.</li>
+      </ul>
+
+      <h2>Security</h2>
+      <ul>
+        <li>Passwords are hashed with Argon2id; session tokens are stored in HTTP-only cookies.</li>
+        <li>Transport is protected with HTTPS, and sensitive endpoints include CSRF protection and server-side validation.</li>
+        <li>Access to production systems is limited to authorized maintainers.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>If you have questions or want to request data deletion, email <a href="mailto:support@textfromimageextractor.app">support@textfromimageextractor.app</a>.</p>
+    </main>
+  </body>
+</html>
